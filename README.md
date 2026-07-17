@@ -1,4 +1,14 @@
-## Hi there 👋
+### Hi there, I'm Mahdi! 👋
+
+I'm a **Backend Software Engineer** specializing in application logic, data integration, and AI-assisted workflows. 
+
+* ⚙️ **Architecture:** Building robust backends for complex interactive software and multi-tenant platforms.
+* 🧠 **AI Integration:** Leveraging Agentic AI (Local LLMs, vLLM) to accelerate development lifecycles.
+* 💻 **Tech Stack:** Node.js, C#, TypeScript, Python.
+* 🗄️ **Databases:** PostgreSQL, SQLite (WAL), Redis.
+* 🚀 **Infrastructure:** Docker, Linux, WebSockets (SSE).
+
+📫 **How to reach me:** Let's connect on [LinkedIn](https://www.linkedin.com/in/mahdialmiskin/).
 
 <!--
 **MAHDI-AQ/MAHDI-AQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
