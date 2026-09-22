@@ -1,6 +1,6 @@
 # Mahdi Almiskin
 
-**Software Engineer · CEO & Lead Developer at [Saliya Games](https://saliyagames.com)**
+**Software Engineer · Lead Developer at [Saliya Games](https://saliyagames.com)**
 
 I build games, backend systems, Arabic software, and local AI tools.
 
@@ -64,7 +64,7 @@ A focused AI/ML engineering contribution covering signer-sample collection, mani
 
 ## Background
 
-- CEO and Lead Developer at Saliya Games
+- Lead Developer at Saliya Games
 - BSc in Management Information Systems
 - IT cooperative experience in Python automation, network planning, and tested recovery workflows
 - Based in Saudi Arabia
