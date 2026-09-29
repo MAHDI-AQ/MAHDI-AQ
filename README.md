@@ -22,7 +22,7 @@ A geopolitical grand-strategy MMO prototype built around an interactive real-wor
 
 The project combines a custom Godot world renderer with an authoritative TypeScript and PostgreSQL/PostGIS backend for economy, production, inventory, travel, diplomacy, elections, laws, war, and naval geography.
 
-### SANAD
+### Marsam
 
 A private art-production platform using SDXL and ComfyUI.
 
