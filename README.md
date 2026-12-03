@@ -1,6 +1,6 @@
 # Hi, I'm Mahdi Almiskin
 
-Saudi Junior AI Systems Developer in the Eastern Province (B.Sc. MIS, May 2025 | Tamheer eligible).
+Junior AI Systems Developer in the Eastern Province, Saudi Arabia.
 I run private multi-GPU Linux servers for local open-weight models, verify performance and reliability under real multi-user load, and build practical Arabic software that runs privately on-site.
 
 ## Featured Project
