@@ -1,80 +1,34 @@
-# Mahdi Almiskin
+# Hi, I'm Mahdi Almiskin
 
-**Software Engineer · Lead Developer at [Saliya Games](https://saliyagames.com)**
+Saudi Junior AI Systems Developer in the Eastern Province (B.Sc. MIS, May 2025 | Tamheer eligible).
+I run private multi-GPU Linux servers for local open-weight models, verify performance and reliability under real multi-user load, and build practical Arabic software that runs privately on-site.
 
-I build games, backend systems, Arabic software, and local AI tools.
+## Featured Project
 
-I work with AI agents across implementation, testing, and documentation while I remain responsible for product direction, architecture, playtesting, and final acceptance.
+### [Strata-AGX](https://github.com/MAHDI-AQ/Strata-AGX) · Experimental AI Systems Lab (`Sep 2026 - Present`)
+Public opt-in fork of `Niko1221/Strata`, built and tested on a private Linux lab (`4x RTX 4090` server and `2x RTX 3090` test workstation) behind an OpenAI-compatible API gateway.
+- Sub-second warm response times under multi-user bursts and over `75%` lower host RAM overhead via lazy KV staging.
+- Over `4x` faster long-context loading and faster English + Arabic generation via draft-head acceleration tested for zero quality loss.
+- Automated release gates: byte-identical default output, coding and tool-calling checks, 8-slot tenant isolation with zero leaks, and clean GPU memory and stability logs.
+- Live benchmarks, configs, and technical notes live in [MAHDI-AQ/Strata-AGX](https://github.com/MAHDI-AQ/Strata-AGX).
 
-## Selected Work
+## Other Selected Work
 
-### The Cleaner's Contract
+- **Continuous Sign Language Recognition Stack** (`Python`, `PyTorch`, `ONNX`, `OpenCV`): Two-week AI/ML contribution covering pose data intake, manifest validation, reproducible training, accuracy evaluation, and ONNX export (private training stack only).
+- **Marsam** (`TypeScript`, `Node.js`, `SQLite`, `Docker`, `ComfyUI`): Internal local AI image-generation and asset-review tool built at Saliya Studio (`Nov 2025 - Nov 2026`) with reusable workflows, run history, and zero cloud API cost.
+- **Hudoor & Arabic Library Archive** (`Python`, `Next.js`, `SQLite`, `Docker`): Private on-site Arabic applications with local Arabic OCR, crash-safe local Arabic voice dictation, printable A4 reports, and verified backups.
+- **The Cleaner's Contract** (`Unity`, `C#`): Steam MVP build delivered under the SGC-2 incubator program at Saliya Studio (`Nov 2025 - Nov 2026`).
 
-A top-down 2D cleaning-sim roguelite in development for PC.
+## Core Stack
 
-I lead the game's technical architecture and systems development across procedural cleaning, debt and progression, sanity, run modifiers, persistence, input, UI, and production tooling.
+- **AI Systems & Infrastructure:** Linux, Multi-GPU NVIDIA Servers, Local LLM Serving (OpenAI APIs), Docker, Windows Server
+- **Testing & Operations:** Performance Benchmarking, Automated Quality & Isolation Testing, Git & GitHub Actions, Veeam Backup
+- **Development:** Python, TypeScript, SQL (SQLite, PostgreSQL), C# (Unity), Local Arabic OCR & Speech-to-Text
 
-[Steam](https://store.steampowered.com/app/4646080/The_Cleaners_Contract/) · [Press Kit](https://saliyagames.com/presskit/the-cleaners-contract/)
+## Links
 
-### Clash of Regions
-
-A geopolitical grand-strategy MMO prototype built around an interactive real-world map.
-
-The project combines a custom Godot world renderer with an authoritative TypeScript and PostgreSQL/PostGIS backend for economy, production, inventory, travel, diplomacy, elections, laws, war, and naval geography.
-
-### Marsam
-
-A private art-production platform using SDXL and ComfyUI.
-
-It brings reusable generation recipes, run history, human review, provenance, Gallery/Library workflows, and exports into one system shared by the website and agent tools.
-
-### Experimental AI Systems Lab
-
-A private AI engineering lab for engine forks, model serving, image generation, agent evaluation, benchmarking, and experiments existing tools do not support yet.
-
-The current research track extends **FreeToken** for **Qwen3.8-Flash-Next** with TP2. We built and correctness-qualified an MTP speculative-decoding path, measured its limits, and shelved it when the speedup did not justify the added complexity. The active work moved to FP8 KV/cache engineering toward a **1M-token aggregate context pool** rather than presenting 1M context as already complete.
-
-### Arabic-First Operational Software
-
-Private Arabic systems for attendance processing, document generation, reading archives, recoverable dictation, OCR review, and long-term data preservation.
-
-These applications prioritize RTL usability, clear workflows, data integrity, privacy, backups, and non-technical users.
-
-### Continuous Sign Language Recognition Training Stack
-
-A focused AI/ML engineering contribution covering signer-sample collection, manifest validation, Pose86 data loading, PyTorch CTC training, checkpoint recovery, evaluation, knowledge-distillation infrastructure, and ONNX export/parity.
-
-## Engineering Focus
-
-- **Backend & Systems Architecture:** Transactional workflows, APIs, real-time systems, state ownership, and recoverability.
-- **Game Technology:** Unity, Godot, gameplay systems, persistence, custom rendering, and data-driven worlds.
-- **Data Engineering:** PostgreSQL/PostGIS, SQLite, schema evolution, backups, validation, and integrity controls.
-- **Applied AI/ML:** PyTorch, ONNX Runtime, model evaluation, local inference, and reproducible training environments.
-- **AI-Assisted Engineering:** Agent-supported implementation, testing, and documentation with human product and architecture ownership.
-- **Operations:** Docker, Linux and Windows environments, private deployments, observability, and recovery workflows.
-
-## Core Technology
-
-- **Languages:** TypeScript, Python, C#, GDScript, PHP, SQL
-- **Backend:** Node.js, Express, FastAPI, WebSockets, REST
-- **Data:** PostgreSQL, PostGIS, SQLite, Redis
-- **Game Engines:** Unity, Godot
-- **AI/ML:** PyTorch, CUDA, ONNX Runtime, MediaPipe
-- **Infrastructure:** Docker, Linux, Windows, Cloudflare
-
-## Background
-
-- Lead Developer at Saliya Games
-- BSc in Management Information Systems
-- IT cooperative experience in Python automation, network planning, and tested recovery workflows
-- Based in Saudi Arabia
-
-Most of my production work is maintained in private repositories. Public links show only the projects and technical material that can be shared safely.
-
-## Connect
-
-- [Saliya Games](https://saliyagames.com)
-- [Portfolio](https://mahdialmiskin.sa)
-- [Email](mailto:mahdialmisken@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/mahdialmiskin/)
-- [GitHub](https://github.com/MAHDI-AQ)
+- Website & Lab Notes: [mahdialmiskin.sa](https://mahdialmiskin.sa)
+- CV (1-page PDF): [mahdi-almiskin-cv.pdf](https://mahdialmiskin.sa/downloads/mahdi-almiskin-cv.pdf)
+- Visual Portfolio (10-page PDF): [mahdi-almiskin-portfolio.pdf](https://mahdialmiskin.sa/downloads/mahdi-almiskin-portfolio.pdf)
+- LinkedIn: [linkedin.com/in/mahdialmiskin](https://www.linkedin.com/in/mahdialmiskin/)
+- Email: [mahdialmisken@gmail.com](mailto:mahdialmisken@gmail.com)
