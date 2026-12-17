@@ -18,4 +18,4 @@ I build and operate bare-metal multi-GPU Linux servers for local open-weight LLM
 
 - Portfolio & Lab Notes: [mahdialmiskin.sa](https://mahdialmiskin.sa)
 - LinkedIn: [linkedin.com/in/mahdialmiskin](https://www.linkedin.com/in/mahdialmiskin/)
-- Email: [mahdialmisken@gmail.com](mailto:mahdialmisken@gmail.com)
+- Email: [contact@mahdialmiskin.sa](mailto:contact@mahdialmiskin.sa)
